@@ -43,8 +43,14 @@ fi
 out="$IN/rebuilt"
 mkdir -p "$out"
 
-# --privileged for the chroot and its mounts.
+# --privileged for the chroot and its mounts. The builder leaves rebuilt/ owned
+# by root, so it goes back to whoever owns the input, or they can't delete it.
+# shellcheck disable=SC2016  # expanded inside the container
 docker run --rm --privileged \
     --volume "$IN:/p" --workdir /p \
-    "$IMAGE" debrebuild --builder=mmdebstrap --buildresult=/p/rebuilt \
-    "$(basename "$buildinfo")"
+    "$IMAGE" sh -c '
+        status=0
+        debrebuild --builder=mmdebstrap --buildresult=/p/rebuilt "$1" || status=$?
+        chown -R --reference=/p /p/rebuilt
+        exit "$status"
+    ' sh "$(basename "$buildinfo")"
