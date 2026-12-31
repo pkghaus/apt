@@ -3730,3 +3730,565 @@
 20:32:14.748066 table@build created L1@24420 N·2345 S·2MiB "E0a..004,v19456":"xCP..b5b,v8895"
 20:32:14.748089 table@build revert @24420
 20:32:14.748625 db@close done T·36.557112ms
+=============== Dec 31, 2026 (UTC) ===============
+14:40:04.146785 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+14:40:04.149191 version@stat F·[4 1567] S·7MiB[5KiB 7MiB] Sc·[1.00 0.07]
+14:40:04.149223 db@open opening
+14:40:04.151152 journal@recovery F·1
+14:40:04.151197 journal@recovery recovering @24418
+14:40:04.151515 version@stat F·[4 1567] S·7MiB[5KiB 7MiB] Sc·[1.00 0.07]
+14:40:04.158621 db@janitor F·1573 G·0
+14:40:04.158669 db@open done T·9.432163ms
+14:40:04.158772 table@compaction L0·1 -> L1·2 S·4MiB Q·19506
+14:40:04.159066 db@close closing
+14:40:04.182955 table@build created L1@24422 N·2345 S·2MiB "E0a..004,v19456":"xCP..b5b,v8895"
+14:40:04.182968 table@build revert @24422
+14:40:04.183354 db@close done T·24.285567ms
+=============== Dec 31, 2026 (UTC) ===============
+14:40:04.223189 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+14:40:04.225814 version@stat F·[4 1567] S·7MiB[5KiB 7MiB] Sc·[1.00 0.07]
+14:40:04.225843 db@open opening
+14:40:04.227775 journal@recovery F·1
+14:40:04.227822 journal@recovery recovering @24420
+14:40:04.228154 version@stat F·[4 1567] S·7MiB[5KiB 7MiB] Sc·[1.00 0.07]
+14:40:04.233835 db@janitor F·1573 G·0
+14:40:04.233869 db@open done T·8.010458ms
+14:40:04.233918 table@compaction L0·1 -> L1·2 S·4MiB Q·19506
+14:40:04.260782 table@build created L1@24424 N·2345 S·2MiB "E0a..004,v19456":"xCP..b5b,v8895"
+14:40:04.287305 table@build created L1@24425 N·767 S·2MiB "xCP..fdb,v8890":"xCP..a2d,v5148"
+14:40:04.287406 version@stat F·[3 1567] S·7MiB[1KiB 7MiB] Sc·[0.75 0.07]
+14:40:04.287737 table@compaction committed F-1 S-3KiB Ke·0 D·2 T·53.799658ms
+14:40:04.287841 table@remove removed @24415
+14:40:04.288079 table@remove removed @24413
+14:40:04.288315 table@remove removed @24414
+14:40:04.329930 memdb@flush N·1 S·375B
+14:40:04.330706 memdb@flush created L0@24427 N·1 S·525B "C58..deb,v19507":"C58..deb,v19507"
+14:40:04.330751 version@stat F·[4 1567] S·7MiB[2KiB 7MiB] Sc·[1.00 0.07]
+14:40:04.331069 memdb@flush committed F·1 T·1.105179ms
+14:40:04.331114 journal@remove removed @24422
+14:40:04.331157 table@move L0@24427 -> L1
+14:40:04.331234 version@stat F·[3 1568] S·7MiB[1KiB 7MiB] Sc·[0.75 0.07]
+14:40:04.332292 transaction@flush created L0@24428 N·4 S·1KiB "Pam..b08,v19508":"xFP..b08,v19509"
+14:40:04.332311 version@stat F·[4 1568] S·7MiB[2KiB 7MiB] Sc·[1.00 0.07]
+14:40:04.332720 table@compaction L0·1 -> L1·3 S·6MiB Q·19511
+14:40:04.332845 db@close closing
+14:40:04.355760 table@build created L1@24429 N·2346 S·2MiB "E0a..004,v19456":"xCP..b5b,v8895"
+14:40:04.355773 table@build revert @24429
+14:40:04.356113 db@close done T·23.26639ms
+=============== Dec 31, 2026 (UTC) ===============
+14:40:04.402656 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+14:40:04.405070 version@stat F·[4 1568] S·7MiB[2KiB 7MiB] Sc·[1.00 0.07]
+14:40:04.405095 db@open opening
+14:40:04.407005 journal@recovery F·1
+14:40:04.407054 journal@recovery recovering @24426
+14:40:04.407920 memdb@flush created L0@24429 N·2 S·2KiB "Ed6..441,v19513":"Ld6..441,v19512"
+14:40:04.408240 version@stat F·[5 1568] S·7MiB[5KiB 7MiB] Sc·[1.25 0.07]
+14:40:04.414230 db@janitor F·1575 G·0
+14:40:04.414270 db@open done T·9.152009ms
+14:40:04.414301 table@compaction L0·1 -> L1·1 S·2MiB Q·19514
+14:40:04.415987 db@close closing
+14:40:04.437497 table@build created L1@24432 N·2345 S·2MiB "E0a..004,v19456":"xCP..b5b,v8895"
+14:40:04.437509 table@build exiting
+14:40:04.437512 table@build revert @24432
+14:40:04.437889 db@close done T·21.900688ms
+=============== Dec 31, 2026 (UTC) ===============
+14:40:04.479046 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+14:40:04.481456 version@stat F·[5 1568] S·7MiB[5KiB 7MiB] Sc·[1.25 0.07]
+14:40:04.481485 db@open opening
+14:40:04.483425 journal@recovery F·1
+14:40:04.483469 journal@recovery recovering @24430
+14:40:04.484351 memdb@flush created L0@24432 N·2 S·2KiB "Ed6..441,v19516":"Ld6..441,v19515"
+14:40:04.484682 version@stat F·[6 1568] S·7MiB[7KiB 7MiB] Sc·[1.50 0.07]
+14:40:04.492321 db@janitor F·1576 G·0
+14:40:04.492366 db@open done T·10.861735ms
+14:40:04.492411 table@compaction L0·2 -> L1·1 S·2MiB Q·19517
+14:40:04.492898 db@close closing
+14:40:04.515374 table@build created L1@24435 N·2345 S·2MiB "E0a..004,v19456":"xCP..b5b,v8895"
+14:40:04.515384 table@build exiting
+14:40:04.515388 table@build revert @24435
+14:40:04.515745 db@close done T·22.845093ms
+=============== Dec 31, 2026 (UTC) ===============
+14:40:04.556320 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+14:40:04.560096 version@stat F·[6 1568] S·7MiB[7KiB 7MiB] Sc·[1.50 0.07]
+14:40:04.560133 db@open opening
+14:40:04.563751 journal@recovery F·1
+14:40:04.563966 journal@recovery recovering @24433
+14:40:04.565744 version@stat F·[6 1568] S·7MiB[7KiB 7MiB] Sc·[1.50 0.07]
+14:40:04.571169 db@janitor F·1576 G·0
+14:40:04.571208 db@open done T·11.0559ms
+14:40:04.571274 table@compaction L0·2 -> L1·1 S·2MiB Q·19517
+14:40:04.593518 table@build created L1@24437 N·2345 S·2MiB "E0a..004,v19456":"xCP..b5b,v8895"
+14:40:04.593632 version@stat F·[4 1568] S·7MiB[2KiB 7MiB] Sc·[1.00 0.07]
+14:40:04.593976 table@compaction committed F-2 S-5KiB Ke·0 D·4 T·22.675779ms
+14:40:04.593994 table@compaction L0·1 -> L1·3 S·6MiB Q·19517
+14:40:04.594272 table@remove removed @24432
+14:40:04.594371 table@remove removed @24429
+14:40:04.594668 table@remove removed @24424
+14:40:04.623494 table@build created L1@24438 N·2346 S·2MiB "E0a..004,v19456":"xCP..b5b,v8895"
+14:40:04.651681 table@build created L1@24439 N·767 S·2MiB "xCP..fdb,v8890":"xCP..a2d,v5148"
+14:40:04.653580 memdb@flush N·1 S·375B
+14:40:04.674195 table@build created L1@24440 N·3907 S·2MiB "xCP..537,v5143":"xFP..66e,v6202"
+14:40:04.674767 memdb@flush created L0@24442 N·1 S·525B "C90..deb,v19518":"C90..deb,v19518"
+14:40:04.674804 version@stat F·[5 1568] S·7MiB[3KiB 7MiB] Sc·[1.25 0.07]
+14:40:04.675093 memdb@flush committed F·1 T·867.135µs
+14:40:04.675150 journal@remove removed @24435
+14:40:04.676545 table@build created L1@24443 N·1 S·612B "xFP..158,v6224":"xFP..158,v6224"
+14:40:04.676730 version@stat F·[4 1569] S·7MiB[2KiB 7MiB] Sc·[1.00 0.07]
+14:40:04.677099 table@compaction committed F~ S-706B Ke·0 D·0 T·83.093116ms
+14:40:04.677132 table@move L0@24442 -> L1
+14:40:04.677338 table@remove removed @24428
+14:40:04.677791 table@remove removed @24437
+14:40:04.678119 table@remove removed @24425
+14:40:04.678350 table@remove removed @24399
+14:40:04.677229 transaction@flush created L0@24444 N·4 S·1KiB "Par..02f,v19519":"xFP..02f,v19520"
+14:40:04.677318 version@stat F·[3 1570] S·7MiB[1KiB 7MiB] Sc·[0.75 0.07]
+14:40:04.678803 version@stat F·[4 1570] S·7MiB[2KiB 7MiB] Sc·[1.00 0.07]
+14:40:04.679222 table@compaction L0·1 -> L1·5 S·6MiB Q·19522
+14:40:04.679259 db@close closing
+14:40:04.679410 db@close done T·149.026µs
+=============== Dec 31, 2026 (UTC) ===============
+14:40:04.727118 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+14:40:04.729520 version@stat F·[4 1570] S·7MiB[2KiB 7MiB] Sc·[1.00 0.07]
+14:40:04.729543 db@open opening
+14:40:04.731437 journal@recovery F·1
+14:40:04.731481 journal@recovery recovering @24441
+14:40:04.732329 memdb@flush created L0@24445 N·2 S·2KiB "Ed6..441,v19524":"Ld6..441,v19523"
+14:40:04.732605 version@stat F·[5 1570] S·7MiB[5KiB 7MiB] Sc·[1.25 0.07]
+14:40:04.738410 db@janitor F·1577 G·0
+14:40:04.738442 db@open done T·8.885926ms
+14:40:04.738505 table@compaction L0·1 -> L1·1 S·2MiB Q·19525
+14:40:04.739671 db@close closing
+14:40:04.761768 table@build created L1@24448 N·2346 S·2MiB "E0a..004,v19456":"xCP..b5b,v8895"
+14:40:04.761779 table@build exiting
+14:40:04.761782 table@build revert @24448
+14:40:04.762174 db@close done T·22.50062ms
+=============== Dec 31, 2026 (UTC) ===============
+14:40:04.804079 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+14:40:04.806461 version@stat F·[5 1570] S·7MiB[5KiB 7MiB] Sc·[1.25 0.07]
+14:40:04.806485 db@open opening
+14:40:04.808395 journal@recovery F·1
+14:40:04.808440 journal@recovery recovering @24446
+14:40:04.809482 memdb@flush created L0@24448 N·2 S·2KiB "Ed6..441,v19527":"Ld6..441,v19526"
+14:40:04.809880 version@stat F·[6 1570] S·7MiB[7KiB 7MiB] Sc·[1.50 0.07]
+14:40:04.816022 db@janitor F·1578 G·0
+14:40:04.816067 db@open done T·9.56413ms
+14:40:04.816127 table@compaction L0·2 -> L1·1 S·2MiB Q·19528
+14:40:04.816494 db@close closing
+14:40:04.839265 table@build created L1@24451 N·2346 S·2MiB "E0a..004,v19456":"xCP..b5b,v8895"
+14:40:04.839275 table@build exiting
+14:40:04.839278 table@build revert @24451
+14:40:04.839664 db@close done T·23.167671ms
+=============== Dec 31, 2026 (UTC) ===============
+14:40:04.878140 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+14:40:04.880576 version@stat F·[6 1570] S·7MiB[7KiB 7MiB] Sc·[1.50 0.07]
+14:40:04.880606 db@open opening
+14:40:04.882564 journal@recovery F·1
+14:40:04.882611 journal@recovery recovering @24449
+14:40:04.882972 version@stat F·[6 1570] S·7MiB[7KiB 7MiB] Sc·[1.50 0.07]
+14:40:04.888299 db@janitor F·1578 G·0
+14:40:04.888340 db@open done T·7.715104ms
+14:40:04.888406 table@compaction L0·2 -> L1·1 S·2MiB Q·19528
+14:40:04.911673 table@build created L1@24453 N·2346 S·2MiB "E0a..004,v19456":"xCP..b5b,v8895"
+14:40:04.911844 version@stat F·[4 1570] S·7MiB[2KiB 7MiB] Sc·[1.00 0.07]
+14:40:04.912196 table@compaction committed F-2 S-5KiB Ke·0 D·4 T·23.740914ms
+14:40:04.912213 table@compaction L0·1 -> L1·5 S·6MiB Q·19528
+14:40:04.912557 table@remove removed @24448
+14:40:04.912713 table@remove removed @24445
+14:40:04.913126 table@remove removed @24438
+14:40:04.935256 table@build created L1@24454 N·2347 S·2MiB "E0a..004,v19456":"xCP..b5b,v8895"
+14:40:04.960727 table@build created L1@24455 N·767 S·2MiB "xCP..fdb,v8890":"xCP..a2d,v5148"
+14:40:04.970448 memdb@flush N·1 S·384B
+14:40:04.980819 table@build created L1@24456 N·3900 S·2MiB "xCP..537,v5143":"xFP..93f,v3976"
+14:40:04.981329 memdb@flush created L0@24458 N·1 S·537B "C4d..deb,v19529":"C4d..deb,v19529"
+14:40:04.981363 version@stat F·[5 1570] S·7MiB[3KiB 7MiB] Sc·[1.25 0.07]
+14:40:04.981631 memdb@flush committed F·1 T·783.699µs
+14:40:04.981685 journal@remove removed @24451
+14:40:04.982375 transaction@flush created L0@24460 N·4 S·1KiB "Pam..5c8,v19530":"xFP..5c8,v19531"
+14:40:04.982396 version@stat F·[6 1570] S·7MiB[4KiB 7MiB] Sc·[1.50 0.07]
+14:40:04.983066 db@close closing
+14:40:04.984535 table@build created L1@24459 N·836 S·295KiB "xFP..347,v3998":"xFP..d89,v18988"
+14:40:04.984544 table@build exiting
+14:40:04.984548 table@build revert @24454
+14:40:04.984914 table@build revert @24455
+14:40:04.985136 table@build revert @24456
+14:40:04.985438 table@build revert @24459
+14:40:04.985685 db@close done T·2.618005ms
+=============== Dec 31, 2026 (UTC) ===============
+14:40:05.033972 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+14:40:05.037650 version@stat F·[6 1570] S·7MiB[4KiB 7MiB] Sc·[1.50 0.07]
+14:40:05.037683 db@open opening
+14:40:05.041312 journal@recovery F·1
+14:40:05.041378 journal@recovery recovering @24457
+14:40:05.044551 memdb@flush created L0@24461 N·2 S·2KiB "E0a..004,v19535":"L0a..004,v19534"
+14:40:05.045094 version@stat F·[7 1570] S·7MiB[7KiB 7MiB] Sc·[1.75 0.07]
+14:40:05.053038 db@janitor F·1579 G·0
+14:40:05.053085 db@open done T·15.36055ms
+14:40:05.053196 table@compaction L0·1 -> L1·1 S·2MiB Q·19536
+14:40:05.055413 db@close closing
+14:40:05.076088 table@build created L1@24464 N·2346 S·2MiB "E0a..004,v19535":"xCP..b5b,v8895"
+14:40:05.076100 table@build exiting
+14:40:05.076104 table@build revert @24464
+14:40:05.076534 db@close done T·21.119573ms
+=============== Dec 31, 2026 (UTC) ===============
+14:40:05.117879 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+14:40:05.120314 version@stat F·[7 1570] S·7MiB[7KiB 7MiB] Sc·[1.75 0.07]
+14:40:05.120339 db@open opening
+14:40:05.122258 journal@recovery F·1
+14:40:05.122456 journal@recovery recovering @24462
+14:40:05.124037 memdb@flush created L0@24464 N·2 S·2KiB "E0a..004,v19538":"L0a..004,v19537"
+14:40:05.124193 version@stat F·[8 1570] S·7MiB[9KiB 7MiB] Sc·[2.00 0.07]
+14:40:05.128995 db@janitor F·1580 G·0
+14:40:05.129027 db@open done T·8.674361ms
+14:40:05.129116 table@compaction L0·2 -> L1·1 S·2MiB Q·19539
+14:40:05.129399 db@close closing
+14:40:05.151269 table@build created L1@24467 N·2346 S·2MiB "E0a..004,v19538":"xCP..b5b,v8895"
+14:40:05.151279 table@build exiting
+14:40:05.151283 table@build revert @24467
+14:40:05.151661 db@close done T·22.259505ms
+=============== Dec 31, 2026 (UTC) ===============
+14:40:05.191086 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+14:40:05.193497 version@stat F·[8 1570] S·7MiB[9KiB 7MiB] Sc·[2.00 0.07]
+14:40:05.193527 db@open opening
+14:40:05.195960 journal@recovery F·1
+14:40:05.196028 journal@recovery recovering @24465
+14:40:05.196760 version@stat F·[8 1570] S·7MiB[9KiB 7MiB] Sc·[2.00 0.07]
+14:40:05.202255 db@janitor F·1580 G·0
+14:40:05.202291 db@open done T·8.744762ms
+14:40:05.202346 table@compaction L0·2 -> L1·1 S·2MiB Q·19539
+14:40:05.230299 table@build created L1@24469 N·2346 S·2MiB "E0a..004,v19538":"xCP..b5b,v8895"
+14:40:05.230445 version@stat F·[6 1570] S·7MiB[4KiB 7MiB] Sc·[1.50 0.07]
+14:40:05.230940 table@compaction committed F-2 S-5KiB Ke·0 D·4 T·28.535647ms
+14:40:05.230971 table@compaction L0·2 -> L1·5 S·6MiB Q·19539
+14:40:05.231277 table@remove removed @24464
+14:40:05.231462 table@remove removed @24461
+14:40:05.231984 table@remove removed @24453
+14:40:05.261181 table@build created L1@24470 N·2348 S·2MiB "E0a..004,v19538":"xCP..b5b,v8895"
+14:40:05.278262 memdb@flush N·1 S·384B
+14:40:05.287799 table@build created L1@24471 N·767 S·2MiB "xCP..fdb,v8890":"xCP..a2d,v5148"
+14:40:05.288471 memdb@flush created L0@24473 N·1 S·537B "C43..deb,v19540":"C43..deb,v19540"
+14:40:05.288543 version@stat F·[7 1570] S·7MiB[4KiB 7MiB] Sc·[1.75 0.07]
+14:40:05.288894 memdb@flush committed F·1 T·1.051499ms
+14:40:05.288962 journal@remove removed @24467
+14:40:05.290075 transaction@flush created L0@24475 N·4 S·1KiB "Par..119,v19541":"xFP..119,v19542"
+14:40:05.290102 version@stat F·[8 1570] S·7MiB[6KiB 7MiB] Sc·[2.00 0.07]
+14:40:05.291708 db@close closing
+14:40:05.309173 table@build created L1@24474 N·3902 S·2MiB "xCP..537,v5143":"xFP..55c,v3954"
+14:40:05.309187 table@build revert @24470
+14:40:05.309551 table@build revert @24471
+14:40:05.310037 table@build revert @24474
+14:40:05.310406 db@write was delayed N·1 T·1.11327ms
+14:40:05.310491 db@close done T·18.7833ms
+=============== Dec 31, 2026 (UTC) ===============
+14:40:05.356629 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+14:40:05.360098 version@stat F·[8 1570] S·7MiB[6KiB 7MiB] Sc·[2.00 0.07]
+14:40:05.360123 db@open opening
+14:40:05.361932 journal@recovery F·1
+14:40:05.361976 journal@recovery recovering @24472
+14:40:05.363096 memdb@flush created L0@24476 N·2 S·2KiB "E0a..004,v19546":"L0a..004,v19545"
+14:40:05.363248 version@stat F·[9 1570] S·7MiB[8KiB 7MiB] Sc·[2.25 0.07]
+14:40:05.368291 db@janitor F·1581 G·0
+14:40:05.368324 db@open done T·8.185163ms
+14:40:05.368790 table@compaction L0·1 -> L1·1 S·2MiB Q·19547
+14:40:05.372028 db@close closing
+14:40:05.392716 table@build created L1@24479 N·2346 S·2MiB "E0a..004,v19546":"xCP..b5b,v8895"
+14:40:05.392727 table@build exiting
+14:40:05.392731 table@build revert @24479
+14:40:05.393041 db@write was delayed N·1 T·1.086201ms
+14:40:05.393129 db@close done T·21.100455ms
+=============== Dec 31, 2026 (UTC) ===============
+14:40:05.434909 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+14:40:05.437387 version@stat F·[9 1570] S·7MiB[8KiB 7MiB] Sc·[2.25 0.07]
+14:40:05.437412 db@open opening
+14:40:05.439342 journal@recovery F·1
+14:40:05.439591 journal@recovery recovering @24477
+14:40:05.441036 memdb@flush created L0@24479 N·2 S·2KiB "E0a..004,v19549":"L0a..004,v19548"
+14:40:05.443051 version@stat F·[10 1570] S·7MiB[11KiB 7MiB] Sc·[2.50 0.07]
+14:40:05.447565 db@janitor F·1582 G·0
+14:40:05.447621 db@open done T·10.193069ms
+14:40:05.447659 table@compaction L0·2 -> L1·1 S·2MiB Q·19550
+14:40:05.448249 db@close closing
+14:40:05.470545 table@build created L1@24482 N·2346 S·2MiB "E0a..004,v19549":"xCP..b5b,v8895"
+14:40:05.470556 table@build exiting
+14:40:05.470559 table@build revert @24482
+14:40:05.470981 db@close done T·22.729647ms
+=============== Dec 31, 2026 (UTC) ===============
+14:40:05.511507 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+14:40:05.514236 version@stat F·[10 1570] S·7MiB[11KiB 7MiB] Sc·[2.50 0.07]
+14:40:05.514267 db@open opening
+14:40:05.516223 journal@recovery F·1
+14:40:05.516267 journal@recovery recovering @24480
+14:40:05.516614 version@stat F·[10 1570] S·7MiB[11KiB 7MiB] Sc·[2.50 0.07]
+14:40:05.522601 db@janitor F·1582 G·0
+14:40:05.522633 db@open done T·8.353013ms
+14:40:05.522684 table@compaction L0·2 -> L1·1 S·2MiB Q·19550
+14:40:05.550226 table@build created L1@24484 N·2346 S·2MiB "E0a..004,v19549":"xCP..b5b,v8895"
+14:40:05.550342 version@stat F·[8 1570] S·7MiB[6KiB 7MiB] Sc·[2.00 0.07]
+14:40:05.550794 table@compaction committed F-2 S-5KiB Ke·0 D·4 T·28.069707ms
+14:40:05.550811 table@compaction L0·3 -> L1·5 S·6MiB Q·19550
+14:40:05.551052 table@remove removed @24479
+14:40:05.551180 table@remove removed @24476
+14:40:05.551515 table@remove removed @24469
+14:40:05.583637 table@build created L1@24485 N·2349 S·2MiB "E0a..004,v19549":"xCP..b5b,v8895"
+14:40:05.604632 table@build created L1@24486 N·767 S·2MiB "xCP..fdb,v8890":"xCP..a2d,v5148"
+14:40:05.614205 memdb@flush N·1 S·384B
+14:40:05.624553 table@build created L1@24487 N·3899 S·2MiB "xCP..537,v5143":"xFP..690,v3394"
+14:40:05.625079 memdb@flush created L0@24489 N·1 S·537B "C21..deb,v19551":"C21..deb,v19551"
+14:40:05.625115 version@stat F·[9 1570] S·7MiB[6KiB 7MiB] Sc·[2.25 0.07]
+14:40:05.625372 memdb@flush committed F·1 T·767.191µs
+14:40:05.625425 journal@remove removed @24482
+14:40:05.627478 transaction@flush created L0@24491 N·4 S·1KiB "Pam..3ca,v19552":"xFP..3ca,v19553"
+14:40:05.627497 version@stat F·[10 1570] S·7MiB[7KiB 7MiB] Sc·[2.50 0.07]
+14:40:05.629185 db@close closing
+14:40:05.629854 table@build created L1@24490 N·843 S·298KiB "xFP..5aa,v3416":"xFP..d89,v18988"
+14:40:05.629864 table@build exiting
+14:40:05.629867 table@build revert @24485
+14:40:05.630196 table@build revert @24486
+14:40:05.630418 table@build revert @24487
+14:40:05.630769 table@build revert @24490
+14:40:05.630930 db@write was delayed N·2 T·2.212256ms
+14:40:05.631013 db@close done T·1.827931ms
+=============== Dec 31, 2026 (UTC) ===============
+14:40:05.678870 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+14:40:05.681249 version@stat F·[10 1570] S·7MiB[7KiB 7MiB] Sc·[2.50 0.07]
+14:40:05.681273 db@open opening
+14:40:05.683177 journal@recovery F·1
+14:40:05.683223 journal@recovery recovering @24488
+14:40:05.684107 memdb@flush created L0@24492 N·2 S·2KiB "Ede..d92,v19557":"Lde..d92,v19556"
+14:40:05.684470 version@stat F·[11 1570] S·7MiB[10KiB 7MiB] Sc·[2.75 0.07]
+14:40:05.691679 db@janitor F·1583 G·0
+14:40:05.691739 db@open done T·10.45034ms
+14:40:05.691840 table@compaction L0·1 -> L1·1 S·2MiB Q·19558
+14:40:05.694622 db@close closing
+14:40:05.715169 table@build created L1@24495 N·2346 S·2MiB "E0a..004,v19549":"xCP..b5b,v8895"
+14:40:05.715180 table@build exiting
+14:40:05.715183 table@build revert @24495
+14:40:05.715558 db@write was delayed N·1 T·1.092966ms
+14:40:05.715657 db@close done T·21.034432ms
+=============== Dec 31, 2026 (UTC) ===============
+14:40:05.756750 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+14:40:05.759122 version@stat F·[11 1570] S·7MiB[10KiB 7MiB] Sc·[2.75 0.07]
+14:40:05.759145 db@open opening
+14:40:05.761090 journal@recovery F·1
+14:40:05.761136 journal@recovery recovering @24493
+14:40:05.762159 memdb@flush created L0@24495 N·2 S·2KiB "Ede..d92,v19560":"Lde..d92,v19559"
+14:40:05.762513 version@stat F·[12 1570] S·7MiB[12KiB 7MiB] Sc·[3.00 0.07]
+14:40:05.768243 db@janitor F·1584 G·0
+14:40:05.768283 db@open done T·9.119681ms
+14:40:05.768329 table@compaction L0·2 -> L1·1 S·2MiB Q·19561
+14:40:05.768879 db@close closing
+14:40:05.791596 table@build created L1@24498 N·2346 S·2MiB "E0a..004,v19549":"xCP..b5b,v8895"
+14:40:05.791607 table@build exiting
+14:40:05.791610 table@build revert @24498
+14:40:05.792051 db@close done T·23.170013ms
+=============== Dec 31, 2026 (UTC) ===============
+14:40:05.832723 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+14:40:05.835278 version@stat F·[12 1570] S·7MiB[12KiB 7MiB] Sc·[3.00 0.07]
+14:40:05.835307 db@open opening
+14:40:05.837221 journal@recovery F·1
+14:40:05.837266 journal@recovery recovering @24496
+14:40:05.837654 version@stat F·[12 1570] S·7MiB[12KiB 7MiB] Sc·[3.00 0.07]
+14:40:05.843329 db@janitor F·1584 G·0
+14:40:05.843368 db@open done T·8.046808ms
+14:40:05.843433 table@compaction L0·2 -> L1·1 S·2MiB Q·19561
+14:40:05.866165 table@build created L1@24500 N·2346 S·2MiB "E0a..004,v19549":"xCP..b5b,v8895"
+14:40:05.866269 version@stat F·[10 1570] S·7MiB[7KiB 7MiB] Sc·[2.50 0.07]
+14:40:05.866721 table@compaction committed F-2 S-5KiB Ke·0 D·4 T·23.267845ms
+14:40:05.866744 table@compaction L0·4 -> L1·5 S·6MiB Q·19561
+14:40:05.867124 table@remove removed @24495
+14:40:05.867250 table@remove removed @24492
+14:40:05.867661 table@remove removed @24484
+14:40:05.889595 table@build created L1@24501 N·2350 S·2MiB "E0a..004,v19549":"xCP..b5b,v8895"
+14:40:05.913430 table@build created L1@24502 N·767 S·2MiB "xCP..fdb,v8890":"xCP..a2d,v5148"
+14:40:05.916038 memdb@flush N·1 S·384B
+14:40:05.935771 table@build created L1@24503 N·3910 S·2MiB "xCP..537,v5143":"xFP..7a8,v18801"
+14:40:05.936295 memdb@flush created L0@24505 N·1 S·537B "Cc6..deb,v19562":"Cc6..deb,v19562"
+14:40:05.936332 version@stat F·[11 1570] S·7MiB[8KiB 7MiB] Sc·[2.75 0.07]
+14:40:05.936606 memdb@flush committed F·1 T·798.538µs
+14:40:05.936651 journal@remove removed @24498
+14:40:05.937411 transaction@flush created L0@24507 N·4 S·1KiB "Par..296,v19563":"xFP..296,v19564"
+14:40:05.937431 version@stat F·[12 1570] S·7MiB[9KiB 7MiB] Sc·[3.00 0.07]
+14:40:05.939397 table@build created L1@24506 N·835 S·295KiB "xFP..7c6,v18823":"xFP..d89,v18988"
+14:40:05.939467 version@stat F·[8 1569] S·7MiB[4KiB 7MiB] Sc·[2.00 0.07]
+14:40:05.939867 table@compaction committed F-5 S-1KiB Ke·0 D·0 T·73.108203ms
+14:40:05.940020 table@remove removed @24491
+14:40:05.940142 table@remove removed @24475
+14:40:05.940255 table@remove removed @24460
+14:40:05.940368 table@remove removed @24444
+14:40:05.940732 table@remove removed @24500
+14:40:05.941059 table@remove removed @24439
+14:40:05.940036 table@compaction L0·1 -> L1·4 S·6MiB Q·19566
+14:40:05.941163 db@close closing
+14:40:05.941409 table@remove removed @24440
+14:40:05.941539 table@remove removed @24443
+14:40:05.941601 table@remove removed @24400
+14:40:05.941417 table@build exiting
+14:40:05.941642 db@write was delayed N·2 T·2.147962ms
+14:40:05.941741 db@close done T·576.487µs
+=============== Dec 31, 2026 (UTC) ===============
+14:40:05.989845 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+14:40:05.992217 version@stat F·[8 1569] S·7MiB[4KiB 7MiB] Sc·[2.00 0.07]
+14:40:05.992241 db@open opening
+14:40:05.994142 journal@recovery F·1
+14:40:05.994187 journal@recovery recovering @24504
+14:40:05.995064 memdb@flush created L0@24508 N·2 S·2KiB "Ede..d92,v19568":"Lde..d92,v19567"
+14:40:05.995421 version@stat F·[9 1569] S·7MiB[7KiB 7MiB] Sc·[2.25 0.07]
+14:40:06.001000 db@janitor F·1580 G·0
+14:40:06.001040 db@open done T·8.786615ms
+14:40:06.001083 table@compaction L0·1 -> L1·1 S·2MiB Q·19569
+14:40:06.003625 db@close closing
+14:40:06.023605 table@build created L1@24511 N·2350 S·2MiB "E0a..004,v19549":"xCP..b5b,v8895"
+14:40:06.023615 table@build exiting
+14:40:06.023619 table@build revert @24511
+14:40:06.023911 db@write was delayed N·1 T·1.100991ms
+14:40:06.023985 db@close done T·20.359661ms
+=============== Dec 31, 2026 (UTC) ===============
+14:40:06.062744 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+14:40:06.065292 version@stat F·[9 1569] S·7MiB[7KiB 7MiB] Sc·[2.25 0.07]
+14:40:06.065322 db@open opening
+14:40:06.067405 journal@recovery F·1
+14:40:06.067452 journal@recovery recovering @24509
+14:40:06.068478 memdb@flush created L0@24511 N·2 S·2KiB "Ede..d92,v19571":"Lde..d92,v19570"
+14:40:06.068856 version@stat F·[10 1569] S·7MiB[9KiB 7MiB] Sc·[2.50 0.07]
+14:40:06.076353 db@janitor F·1581 G·0
+14:40:06.076396 db@open done T·11.058662ms
+14:40:06.076437 table@compaction L0·2 -> L1·1 S·2MiB Q·19572
+14:40:06.077008 db@close closing
+14:40:06.104964 table@build created L1@24514 N·2350 S·2MiB "E0a..004,v19549":"xCP..b5b,v8895"
+14:40:06.104974 table@build exiting
+14:40:06.104977 table@build revert @24514
+14:40:06.105302 db@close done T·28.293161ms
+=============== Dec 31, 2026 (UTC) ===============
+14:40:06.139648 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+14:40:06.142402 version@stat F·[10 1569] S·7MiB[9KiB 7MiB] Sc·[2.50 0.07]
+14:40:06.142433 db@open opening
+14:40:06.145083 journal@recovery F·1
+14:40:06.145258 journal@recovery recovering @24512
+14:40:06.146028 version@stat F·[10 1569] S·7MiB[9KiB 7MiB] Sc·[2.50 0.07]
+14:40:06.151805 db@janitor F·1581 G·0
+14:40:06.151847 db@open done T·9.394043ms
+14:40:06.151936 table@compaction L0·2 -> L1·1 S·2MiB Q·19572
+14:40:06.176860 table@build created L1@24516 N·2350 S·2MiB "E0a..004,v19549":"xCP..b5b,v8895"
+14:40:06.176971 version@stat F·[8 1569] S·7MiB[4KiB 7MiB] Sc·[2.00 0.07]
+14:40:06.177541 table@compaction committed F-2 S-5KiB Ke·0 D·4 T·25.584508ms
+14:40:06.177556 table@compaction L0·1 -> L1·4 S·6MiB Q·19572
+14:40:06.177930 table@remove removed @24511
+14:40:06.178054 table@remove removed @24508
+14:40:06.178410 table@remove removed @24501
+14:40:06.203536 table@build created L1@24517 N·2351 S·2MiB "E0a..004,v19549":"xCP..b5b,v8895"
+14:40:06.226864 table@build created L1@24518 N·767 S·2MiB "xCP..fdb,v8890":"xCP..a2d,v5148"
+14:40:06.247419 table@build created L1@24519 N·3903 S·2MiB "xCP..537,v5143":"xFP..91c,v3372"
+14:40:06.250996 table@build created L1@24520 N·845 S·298KiB "xFP..690,v3394":"xFP..d89,v18988"
+14:40:06.251069 version@stat F·[7 1569] S·7MiB[3KiB 7MiB] Sc·[1.75 0.07]
+14:40:06.251414 table@compaction committed F-1 S-1KiB Ke·0 D·0 T·73.839826ms
+14:40:06.251425 table@move L0@24505 -> L1
+14:40:06.251458 version@stat F·[6 1570] S·7MiB[3KiB 7MiB] Sc·[1.50 0.07]
+14:40:06.251620 table@remove removed @24507
+14:40:06.252203 table@remove removed @24516
+14:40:06.252522 table@remove removed @24502
+14:40:06.252895 table@remove removed @24503
+14:40:06.253051 table@remove removed @24506
+14:40:06.253076 table@move L0@24489 -> L1
+14:40:06.253110 version@stat F·[5 1571] S·7MiB[2KiB 7MiB] Sc·[1.25 0.07]
+14:40:06.253552 table@move L0@24473 -> L1
+14:40:06.253587 version@stat F·[4 1572] S·7MiB[2KiB 7MiB] Sc·[1.00 0.07]
+14:40:06.253875 table@move L0@24458 -> L1
+14:40:06.253907 version@stat F·[3 1573] S·7MiB[1KiB 7MiB] Sc·[0.75 0.07]
+14:40:34.426809 db@close closing
+14:40:34.427134 db@close done T·322.458µs
+=============== Dec 31, 2026 (UTC) ===============
+14:40:34.466442 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+14:40:34.468898 version@stat F·[3 1573] S·7MiB[1KiB 7MiB] Sc·[0.75 0.07]
+14:40:34.468923 db@open opening
+14:40:34.470867 journal@recovery F·1
+14:40:34.470912 journal@recovery recovering @24514
+14:40:34.472588 memdb@flush created L0@24521 N·4 S·3KiB "E16..ain,v19576":"xCP..296,v19574"
+14:40:34.472896 version@stat F·[4 1573] S·7MiB[4KiB 7MiB] Sc·[1.00 0.07]
+14:40:34.479343 db@janitor F·1579 G·0
+14:40:34.479383 db@open done T·10.439978ms
+14:40:34.479428 table@compaction L0·1 -> L1·2 S·4MiB Q·19577
+14:40:34.479645 db@close closing
+14:40:34.503018 table@build created L1@24524 N·2352 S·2MiB "E0a..004,v19549":"xCP..b5b,v8895"
+14:40:34.503033 table@build revert @24524
+14:40:34.503444 db@close done T·23.797156ms
+=============== Dec 31, 2026 (UTC) ===============
+14:40:34.536897 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+14:40:34.539444 version@stat F·[4 1573] S·7MiB[4KiB 7MiB] Sc·[1.00 0.07]
+14:40:34.539475 db@open opening
+14:40:34.541413 journal@recovery F·1
+14:40:34.541458 journal@recovery recovering @24522
+14:40:34.541790 version@stat F·[4 1573] S·7MiB[4KiB 7MiB] Sc·[1.00 0.07]
+14:40:34.547289 db@janitor F·1579 G·0
+14:40:34.547323 db@open done T·7.830259ms
+14:40:34.547367 table@compaction L0·1 -> L1·2 S·4MiB Q·19577
+14:40:34.572445 table@build created L1@24526 N·2352 S·2MiB "E0a..004,v19549":"xCP..b5b,v8895"
+14:40:34.595481 table@build created L1@24527 N·768 S·2MiB "xCP..fdb,v8890":"xCP..a2d,v5148"
+14:40:34.595587 version@stat F·[3 1573] S·7MiB[1KiB 7MiB] Sc·[0.75 0.07]
+14:40:34.595999 table@compaction committed F-1 S-3KiB Ke·0 D·2 T·48.61194ms
+14:40:34.596166 table@remove removed @24521
+14:40:34.596522 table@remove removed @24517
+14:40:34.596804 table@remove removed @24518
+14:41:02.880153 db@close closing
+14:41:02.880478 db@close done T·317.635µs
+=============== Dec 31, 2026 (UTC) ===============
+14:41:02.921327 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+14:41:02.924166 version@stat F·[3 1573] S·7MiB[1KiB 7MiB] Sc·[0.75 0.07]
+14:41:02.924197 db@open opening
+14:41:02.926246 journal@recovery F·1
+14:41:02.926293 journal@recovery recovering @24524
+14:41:02.927283 memdb@flush created L0@24528 N·4 S·3KiB "E2e..ain,v19581":"xCP..119,v19579"
+14:41:02.927659 version@stat F·[4 1573] S·7MiB[4KiB 7MiB] Sc·[1.00 0.07]
+14:41:02.933110 db@janitor F·1579 G·0
+14:41:02.933149 db@open done T·8.929817ms
+14:41:02.933194 table@compaction L0·1 -> L1·2 S·4MiB Q·19582
+14:41:02.933522 db@close closing
+14:41:02.957857 table@build created L1@24531 N·2353 S·2MiB "E0a..004,v19549":"xCP..b5b,v8895"
+14:41:02.957874 table@build revert @24531
+14:41:02.958219 db@close done T·24.694355ms
+=============== Dec 31, 2026 (UTC) ===============
+14:41:02.990347 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+14:41:02.992881 version@stat F·[4 1573] S·7MiB[4KiB 7MiB] Sc·[1.00 0.07]
+14:41:02.992911 db@open opening
+14:41:02.994980 journal@recovery F·1
+14:41:02.995024 journal@recovery recovering @24529
+14:41:02.995369 version@stat F·[4 1573] S·7MiB[4KiB 7MiB] Sc·[1.00 0.07]
+14:41:03.001644 db@janitor F·1579 G·0
+14:41:03.001684 db@open done T·8.753895ms
+14:41:03.001741 table@compaction L0·1 -> L1·2 S·4MiB Q·19582
+14:41:03.026683 table@build created L1@24533 N·2353 S·2MiB "E0a..004,v19549":"xCP..b5b,v8895"
+14:41:03.052277 table@build created L1@24534 N·769 S·2MiB "xCP..fdb,v8890":"xCP..a2d,v5148"
+14:41:03.052438 version@stat F·[3 1573] S·7MiB[1KiB 7MiB] Sc·[0.75 0.07]
+14:41:03.053268 table@compaction committed F-1 S-3KiB Ke·0 D·2 T·51.498243ms
+14:41:03.053454 table@remove removed @24528
+14:41:03.053868 table@remove removed @24526
+14:41:03.054172 table@remove removed @24527
+14:41:29.735061 db@close closing
+14:41:29.735353 db@close done T·287.333µs
+=============== Dec 31, 2026 (UTC) ===============
+14:41:55.345317 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+14:41:55.347895 version@stat F·[3 1573] S·7MiB[1KiB 7MiB] Sc·[0.75 0.07]
+14:41:55.347919 db@open opening
+14:41:55.350049 journal@recovery F·1
+14:41:55.350105 journal@recovery recovering @24531
+14:41:55.351057 memdb@flush created L0@24535 N·4 S·2KiB "Ec9..ain,v19586":"xCP..02f,v19584"
+14:41:55.351431 version@stat F·[4 1573] S·7MiB[4KiB 7MiB] Sc·[1.00 0.07]
+14:41:55.357849 db@janitor F·1579 G·0
+14:41:55.357891 db@open done T·9.952281ms
+14:41:55.357942 table@compaction L0·1 -> L1·2 S·4MiB Q·19587
+14:41:55.358153 db@close closing
+14:41:55.382571 table@build created L1@24538 N·2354 S·2MiB "E0a..004,v19549":"xCP..b5b,v8895"
+14:41:55.382599 table@build revert @24538
+14:41:55.383141 db@close done T·24.985425ms
+=============== Dec 31, 2026 (UTC) ===============
+14:41:55.416804 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+14:41:55.419351 version@stat F·[4 1573] S·7MiB[4KiB 7MiB] Sc·[1.00 0.07]
+14:41:55.419378 db@open opening
+14:41:55.421521 journal@recovery F·1
+14:41:55.421568 journal@recovery recovering @24536
+14:41:55.422105 version@stat F·[4 1573] S·7MiB[4KiB 7MiB] Sc·[1.00 0.07]
+14:41:55.428457 db@janitor F·1579 G·0
+14:41:55.428499 db@open done T·9.103383ms
+14:41:55.428593 table@compaction L0·1 -> L1·2 S·4MiB Q·19587
+14:41:55.430271 db@close closing
+14:41:55.452852 table@build created L1@24540 N·2354 S·2MiB "E0a..004,v19549":"xCP..b5b,v8895"
+14:41:55.452871 table@build revert @24540
+14:41:55.453381 db@close done T·23.108208ms
